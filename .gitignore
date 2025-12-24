@@ -1,0 +1,10 @@
+# Large data files
+*.parquet
+__pycache__/
+output/
+.ipynb_checkpoints/
+*.class
+*.exe
+*.o
+*.pyc
+.env
